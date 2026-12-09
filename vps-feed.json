@@ -1,5 +1,5 @@
 {
-  "updated": "12-08 11:39",
+  "updated": "12-09 11:49",
   "orderable": 8,
   "dmit": "无货",
   "items": [
@@ -8,9 +8,9 @@
     {"name": "AkileCloud 9929", "price": "¥799", "tag": "主力可用"},
     {"name": "AkkoCloud GIA", "price": "≈$75", "tag": "上次有货"},
     {"name": "RakSmart 精品网", "price": "$174.9", "tag": "上次有货"},
+    {"name": "CloudCone", "price": "$18.28", "tag": "上次有货"},
+    {"name": "GreenCloud 圣何塞", "price": "$49", "tag": "捡漏"},
     {"name": "VirMach NVMe2G", "price": "$40", "tag": "捡漏"},
-    {"name": "GreenCloud 圣何塞", "price": "$25", "tag": "捡漏"},
-    {"name": "RackNerd", "price": "$21.99", "tag": "捡漏"},
-    {"name": "CloudCone", "price": "$18.28", "tag": "上次有货"}
+    {"name": "RackNerd", "price": "$21.99", "tag": "捡漏"}
   ]
 }
