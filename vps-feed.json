@@ -1,11 +1,10 @@
 {
-  "updated": "12-10 11:53",
+  "updated": "12-11 11:42",
   "orderable": 7,
   "dmit": "无货",
   "items": [
     {"name": "ByteVirt Elite 2G", "price": "$160", "tag": "主力优选"},
     {"name": "ByteVirt Elite 1G", "price": "$80", "tag": "主力可用"},
-    {"name": "ByteVirt GIA 2G", "price": "$200", "tag": "主力可用"},
     {"name": "AkileCloud 9929", "price": "¥799", "tag": "主力可用"},
     {"name": "AkkoCloud GIA", "price": "¥499", "tag": "上次有货"},
     {"name": "RakSmart 精品网", "price": "$174.9", "tag": "上次有货"},
