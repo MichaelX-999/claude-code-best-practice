@@ -1,5 +1,5 @@
 {
-  "updated": "12-18 11:43",
+  "updated": "12-19 11:52",
   "orderable": 7,
   "dmit": "无货",
   "items": [
@@ -29,13 +29,13 @@
       "tag": "上次有货"
     },
     {
-      "name": "DediOne CMIN2",
-      "price": "$29.99",
-      "tag": "捡漏"
-    },
-    {
       "name": "VirMach NVMe2G",
       "price": "$40",
+      "tag": "上次有货"
+    },
+    {
+      "name": "DediOne CMIN2",
+      "price": "$29.99",
       "tag": "捡漏"
     },
     {
