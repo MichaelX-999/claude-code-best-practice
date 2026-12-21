@@ -1,16 +1,16 @@
 {
-  "date": "12-20 周日",
-  "focus": "Anthropic 宣布下一代 Opus 将拦截大模型预训练研究、内部模型却不受限，成为今天最具格局意义的一件事。",
+  "date": "12-21 周一",
+  "focus": "Anthropic宣布下一代Claude Opus将拒绝协助大模型预训练研究、内部模型却不受限，头部实验室开始主动给公开模型的能力设上限。",
   "news": [
-    "Anthropic 宣布下一代 Opus 拦截大模型预训练研究",
-    "美国商务部长称已许可向中国销售英伟达 H200",
-    "世界人工智能合作组织在上海正式投入实体化运行",
-    "微软提前后量子加密迁移目标",
-    "腾讯 WorkBuddy 接入阿里 Qwen4-Max，办公智能体借用对手旗舰模型"
+    "Anthropic：下一代Claude Opus将拒绝协助大模型预训练研究",
+    "美国出口管制再收紧：英伟达要求云厂商核查客户的客户",
+    "Anthropic今日纳入纳斯达克100指数",
+    "Meta开源Muse Glimmer 1.5：单张消费级显卡可跑",
+    "世界人工智能合作组织在上海启动实体化运行，陈杰任首任秘书长"
   ],
   "frontier": [
-    "Meta 开源 Muse Glimmer 1.5，可在消费级硬件本地运行",
-    "Anthropic 限研政策把公开模型研发能力锚定在 Opus 5.5 附近",
-    "英伟达开源 Nemotron-Labs Cascade-3，主攻智能体编程"
+    "独立评测：Glimmer 1.5登顶开源小模型",
+    "Gemini Helium独立评测与Opus 5.5同分",
+    "OpenAI桌面智能体Skydive登陆Windows，Plus用户可免费试用"
   ]
 }
