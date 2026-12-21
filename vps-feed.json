@@ -1,6 +1,6 @@
 {
-  "updated": "12-20 11:45",
-  "orderable": 7,
+  "updated": "12-21 11:44",
+  "orderable": 8,
   "dmit": "无货",
   "items": [
     {
@@ -12,6 +12,11 @@
       "name": "ByteVirt Elite 1G",
       "price": "$80",
       "tag": "上次有货"
+    },
+    {
+      "name": "AkileCloud 9929",
+      "price": "¥399",
+      "tag": "主力可用"
     },
     {
       "name": "AkkoCloud GIA",
