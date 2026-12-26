@@ -1,18 +1,8 @@
 {
-  "updated": "12-25 11:46",
-  "orderable": 8,
+  "updated": "12-26 11:48",
+  "orderable": 7,
   "dmit": "无货",
   "items": [
-    {
-      "name": "ByteVirt Elite 2G",
-      "price": "$160",
-      "tag": "主力优选"
-    },
-    {
-      "name": "ByteVirt Elite 1G",
-      "price": "$80",
-      "tag": "主力可用"
-    },
     {
       "name": "AkileCloud 9929",
       "price": "¥399",
